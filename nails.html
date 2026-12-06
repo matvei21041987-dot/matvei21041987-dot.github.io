@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Студия «Лак» — маникюр и педикюр</title>
+<meta name="description" content="Маникюр, покрытие, наращивание, педикюр. Цены, адрес, запись.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F5F2EF;--ink:#1D1630;--muted:#5A5068;--line:#DDD5E0;--btn:#7A2150;--btn-ink:#FFFFFF;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#17121F;--ink:#F1ECF7;--muted:#B3A8C2;--line:#352C45;--btn:#E7A6C8;--btn-ink:#1D1630;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Jost,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:18px;line-height:1.55}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.serif{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif}
+header{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;padding-top:22px;padding-bottom:6px}
+.logo{font-size:30px;font-weight:700;text-decoration:none}
+.tel{display:inline-flex;align-items:center;min-height:44px;font-weight:500;text-decoration:none}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center;padding-top:48px;padding-bottom:56px}
+h1{margin:0;font-size:clamp(44px,8vw,84px);line-height:.98;font-weight:700}
+.lead{margin:20px 0 0;max-width:28em;color:var(--muted)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;font-weight:500;text-decoration:none;background:var(--btn);color:var(--btn-ink)}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.studio{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.nails{display:flex;align-items:flex-end;gap:10px;min-height:120px}
+.nail{--old:#8E2C5B;--c:#8E2C5B;position:relative;display:block;overflow:hidden;border-radius:45% 45% 16% 16%/32% 32% 10% 10%;background:var(--old);box-shadow:inset 0 -10px 14px rgba(0,0,0,.14)}
+.nail::after{content:"";position:absolute;inset:0;background:var(--c);z-index:1}
+.nail.go::after{animation:paint .55s ease-out both;animation-delay:var(--d,0s)}
+.nail i{position:absolute;left:18%;top:8%;width:20%;height:56%;border-radius:50%;background:linear-gradient(rgba(255,255,255,.6),rgba(255,255,255,0));z-index:2}
+.nail::before{content:"";position:absolute;top:0;bottom:0;left:0;width:60%;z-index:3;background:linear-gradient(105deg,transparent 30%,rgba(255,255,255,.5) 50%,transparent 70%);animation:shine 5s ease-in-out infinite;animation-delay:var(--s,0s)}
+@keyframes paint{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
+@keyframes shine{0%,55%{transform:translateX(-120%)}100%{transform:translateX(260%)}}
+@media (prefers-reduced-motion:reduce){.nail::before{animation-duration:9s}}
+.cname{margin:0;font-weight:500}
+.sw{display:flex;flex-wrap:wrap;gap:10px}
+.dot{width:44px;height:44px;border-radius:50%;border:0;padding:0;cursor:pointer;background-image:radial-gradient(circle at 30% 26%,rgba(255,255,255,.6) 0 9%,transparent 10%)}
+.dot[aria-pressed="true"]{outline:3px solid var(--ink);outline-offset:3px}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+h2{margin:0 0 20px;font-size:clamp(32px,5vw,46px);line-height:1.05;font-weight:700}
+section{padding:48px 0;border-top:1px solid var(--line)}
+.row{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.row b{font-weight:500;white-space:nowrap}
+.note{margin:16px 0 0;color:var(--muted);font-size:16px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px}
+h3{margin:0 0 6px;font-size:18px;font-weight:500}
+.cols p{margin:0}
+.link{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:3px}
+footer{padding:24px 0 36px;color:var(--muted);font-size:15px}
+@media (max-width:700px){.hero{grid-template-columns:1fr;padding-top:32px}.nails{gap:8px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<a class="logo serif" href="#">Студия «Лак»</a>
+<a class="tel" href="tel:+79000000000">+7 (900) 000-00-00</a>
+</header>
+<div class="hero">
+<div>
+<h1 class="serif">Аккуратный маникюр без спешки</h1>
+<p class="lead">Маникюр, покрытие гель-лаком, наращивание и педикюр. Запись по телефону или во ВКонтакте.</p>
+<div class="btns">
+<a class="btn" href="tel:+79000000000">Записаться по телефону</a>
+<a class="btn alt" href="https://vk.com/">Написать во ВКонтакте</a>
+</div>
+</div>
+<div class="studio"><div class="nails" aria-hidden="true"><span class="nail" style="width:60px;height:88px;rotate:-7deg"><i></i></span><span class="nail" style="width:52px;height:100px;rotate:-3deg"><i></i></span><span class="nail" style="width:54px;height:110px;rotate:0deg"><i></i></span><span class="nail" style="width:52px;height:102px;rotate:3deg"><i></i></span><span class="nail" style="width:46px;height:80px;rotate:7deg"><i></i></span></div><p class="cname" id="cname" aria-live="polite">Цвет лака: Бордо</p><div class="sw" role="group" aria-label="Выберите цвет лака"><button type="button" class="dot" data-c="#8E2C5B" data-n="Бордо" aria-label="Бордо" aria-pressed="true" style="background-color:#8E2C5B"></button><button type="button" class="dot" data-c="#C7516A" data-n="Роза" aria-label="Роза" aria-pressed="false" style="background-color:#C7516A"></button><button type="button" class="dot" data-c="#E9B7A8" data-n="Персик" aria-label="Персик" aria-pressed="false" style="background-color:#E9B7A8"></button><button type="button" class="dot" data-c="#2B2D5B" data-n="Тёмно-синий" aria-label="Тёмно-синий" aria-pressed="false" style="background-color:#2B2D5B"></button><button type="button" class="dot" data-c="#5E7F6B" data-n="Шалфей" aria-label="Шалфей" aria-pressed="false" style="background-color:#5E7F6B"></button><button type="button" class="dot" data-c="#D9C7B8" data-n="Нюд" aria-label="Нюд" aria-pressed="false" style="background-color:#D9C7B8"></button></div></div>
+</div>
+<section>
+<h2 class="serif">Услуги и цены</h2>
+<div class="row"><span>Маникюр классический</span><b>от 1&nbsp;200&nbsp;₽</b></div>
+<div class="row"><span>Маникюр с покрытием гель-лаком</span><b>от 1&nbsp;800&nbsp;₽</b></div>
+<div class="row"><span>Наращивание</span><b>от 3&nbsp;000&nbsp;₽</b></div>
+<div class="row"><span>Педикюр</span><b>от 2&nbsp;200&nbsp;₽</b></div>
+<div class="row"><span>Дизайн, один ноготь</span><b>от 100&nbsp;₽</b></div>
+<div class="row"><span>Снятие покрытия</span><b>от 300&nbsp;₽</b></div>
+<p class="note">Итоговая цена зависит от длины и выбранного дизайна. Мастер назовёт её до начала работы.</p>
+</section>
+<section>
+<h2 class="serif">Как нас найти</h2>
+<div class="cols">
+<div><h3>Адрес</h3><p>ул. Примерная, 12, 2 этаж</p><a class="link" href="https://yandex.ru/maps/">Открыть на карте</a></div>
+<div><h3>Часы работы</h3><p>Ежедневно 10:00–21:00<br>Запись заранее</p></div>
+<div><h3>Запись</h3><a class="link" href="tel:+79000000000">+7 (900) 000-00-00</a><br><a class="link" href="https://vk.com/">ВКонтакте</a></div>
+</div>
+</section>
+<footer>Пример сайта для студии маникюра. Название, цены и контакты нужно заменить на настоящие.</footer>
+</div>
+<script>
+(function () {
+  var nails = [].slice.call(document.querySelectorAll('.nail'));
+  var btns = [].slice.call(document.querySelectorAll('.dot'));
+  var name = document.getElementById('cname');
+  var cur = '#8E2C5B';
+  nails.forEach(function (n, i) {
+    n.style.setProperty('--d', (i * 0.09) + 's');
+    n.style.setProperty('--s', (i * 0.25) + 's');
+  });
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var c = b.getAttribute('data-c');
+      if (c === cur) return;
+      nails.forEach(function (n) {
+        n.classList.remove('go');
+        n.style.setProperty('--old', cur);
+        n.style.setProperty('--c', c);
+      });
+      void document.body.offsetWidth;
+      nails.forEach(function (n) { n.classList.add('go'); });
+      cur = c;
+      name.textContent = 'Цвет лака: ' + b.getAttribute('data-n');
+      btns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+    });
+  });
+})();
+</script>
+</body>
+</html>
